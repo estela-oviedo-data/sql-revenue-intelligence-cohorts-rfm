@@ -97,7 +97,7 @@ data/generate_data.py ──► revenue.db ──► v_order_revenue (vista base
 ## 📬 Contacto
 
 **Estela Oviedo** — Data Analytics · SQL · Power BI · Python · IA
-[LinkedIn](https://www.linkedin.com/in/estela-oviedo) · [GitHub](https://github.com/Rumenco1221)
+[LinkedIn](https://www.linkedin.com/in/estela-oviedo-cortez-796303228) · [GitHub](https://github.com/Rumenco1221)
 
 ---
 <sub>Licencia MIT · Los datos incluidos son sintéticos y generados por script.</sub>
