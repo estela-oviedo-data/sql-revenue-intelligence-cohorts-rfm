@@ -52,7 +52,7 @@ Una librería de consultas SQL **documentadas, testeadas y reutilizables** sobre
 ## ⚙️ Instalación
 
 ```bash
-git clone https://github.com/Rumenco1221/sql-revenue-intelligence-cohorts-rfm.git
+git clone https://github.com/estela-oviedo-data/sql-revenue-intelligence-cohorts-rfm.git
 cd sql-revenue-intelligence-cohorts-rfm
 python -m venv .venv && source .venv/bin/activate   # en Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -97,7 +97,7 @@ data/generate_data.py ──► revenue.db ──► v_order_revenue (vista base
 ## 📬 Contacto
 
 **Estela Oviedo** — Data Analytics · SQL · Power BI · Python · IA
-[LinkedIn](https://www.linkedin.com/in/estela-oviedo-cortez-796303228) · [GitHub](https://github.com/Rumenco1221)
+[LinkedIn](https://www.linkedin.com/in/estela-oviedo-cortez-796303228) · [GitHub](https://github.com/estela-oviedo-data)
 
 ---
 <sub>Licencia MIT · Los datos incluidos son sintéticos y generados por script.</sub>
